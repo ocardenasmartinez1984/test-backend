@@ -1,0 +1,32 @@
+# Control de versión y CI/CD
+.git
+.gitignore
+.gitattributes
+
+# Artefactos de build (el jar se compila dentro del contenedor)
+target/
+
+# IDEs y archivos de SO
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+.DS_Store
+Thumbs.db
+
+# Docs y despliegue (no van al contexto de build)
+HELP.md
+render.yaml
+docker-compose.yml
+Dockerfile
+.dockerignore
+
+# Logs y secretos locales
+*.log
+logs/
+*.env
+application-local.yml
+application-*.local.yml
