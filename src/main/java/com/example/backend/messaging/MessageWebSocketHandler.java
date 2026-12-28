@@ -12,8 +12,8 @@ import org.springframework.web.socket.WebSocketSession;
 import org.springframework.web.socket.handler.TextWebSocketHandler;
 
 /**
- * Sesiones WebSocket conectadas a /ws/messages: cada mensaje consumido desde
- * Kafka se reenvía aquí a todos los clientes conectados.
+ * Sesiones WebSocket conectadas a /ws/messages: cada mensaje publicado por el
+ * endpoint HTTP se reenvía aquí a todos los clientes conectados.
  */
 @Component
 public class MessageWebSocketHandler extends TextWebSocketHandler {
