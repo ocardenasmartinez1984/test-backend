@@ -6,12 +6,9 @@ spring:
   application:
     name: backend
   datasource:
-    # Credenciales por entorno: en Render llegan como SPRING_DATASOURCE_URL /
-    # USERNAME / PASSWORD (variables gestionadas en el dashboard); en local
-    # caen a los valores de un PostgreSQL de desarrollo.
-    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/postgres}
-    username: ${SPRING_DATASOURCE_USERNAME:postgres}
-    password: ${SPRING_DATASOURCE_PASSWORD:postgres}
+    url: jdbc:postgresql://dpg-dcpf12gae00c738fnolg-a:5432/postgre_test_t86h
+    username: postgre_test_t86h_user
+    password: dWuOjwiYwpfEVZupeMutfyOfuEa6NkZA
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
