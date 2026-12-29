@@ -43,3 +43,6 @@ bin/
 application-local.yml
 application-*.local.yml
 *.env
+
+# Local assets (no forman parte del despliegue)
+postgre.png
