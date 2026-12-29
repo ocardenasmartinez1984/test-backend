@@ -12,3 +12,12 @@ services:
         value: prod
       - key: CORS_ALLOWED_ORIGINS
         sync: false
+      # Conexión a PostgreSQL de Render: se configuran en el dashboard
+      # (Environment) con la URL interna (jdbc:postgresql://host:5432/db),
+      # el usuario y la contraseña actuales de la base.
+      - key: SPRING_DATASOURCE_URL
+        sync: false
+      - key: SPRING_DATASOURCE_USERNAME
+        sync: false
+      - key: SPRING_DATASOURCE_PASSWORD
+        sync: false
